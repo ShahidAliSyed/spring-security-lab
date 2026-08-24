@@ -1,0 +1,3 @@
+INSERT INTO users (id, created_at, email, enabled, name, password_hash, role) VALUES (1, CURRENT_TIMESTAMP, 'admin@example.com', TRUE, 'Admin User', '$2b$10$ccyOwAmuXlYF8memRcGjFuxZiIw3Fd4.cOdUHlZLOzkDSqw4hCMCW', 'ADMIN');
+INSERT INTO users (id, created_at, email, enabled, name, password_hash, role) VALUES (2, CURRENT_TIMESTAMP, 'analyst@example.com', TRUE, 'Access Analyst', '$2b$10$x0kSNGSEx6kzE6ngmT1Wg.ICLHuqqAwkuMiRzT7AxSYKcIdzXnipS', 'USER');
+INSERT INTO users (id, created_at, email, enabled, name, password_hash, role) VALUES (3, CURRENT_TIMESTAMP, 'disabled.user@example.com', FALSE, 'Disabled User', '$2b$10$x0kSNGSEx6kzE6ngmT1Wg.ICLHuqqAwkuMiRzT7AxSYKcIdzXnipS', 'USER');
