@@ -8,12 +8,20 @@ The goal is to move from HTTP Basic authentication to token-based authentication
 
 ## Current status
 
-This module is scaffolded and prepared for extension.
+This module now includes:
 
-Current files include:
+- JWT login endpoint
+- JWT request filter
+- database-backed user lookup
+- protected document APIs
+- Postman and curl examples under `postman/`
 
-- `src/main/java/com/shad/basic_security/JWTSecurityApplication.java`
-- `src/main/resources/application.yaml`
+## Package layout
+
+- `presentation` for controllers and API error responses
+- `application` for use cases and request/response models
+- `domain` for business entities and JWT token logic
+- `infrastructure` for persistence, security filters, and Spring config
 
 ## Planned learning goals
 
@@ -57,14 +65,18 @@ Client
 }
 ```
 
-## Next implementation steps
+## Available APIs
 
-1. Add user authentication service
-2. Generate JWT on successful login
-3. Add JWT validation filter
-4. Protect routes using authorization rules
-5. Add refresh token support if needed
-6. Add integration tests for valid and invalid tokens
+1. `POST /api/jwt-security/auth/authToken`
+2. `GET /api/jwt-security/documents`
+3. `GET /api/jwt-security/documents/{id}`
+4. `POST /api/jwt-security/documents`
+5. `DELETE /api/jwt-security/documents/{id}`
+
+## API examples
+
+- Postman collection: `postman/jwt-security-postman-collection.json`
+- Curl examples: `postman/jwt-security-sample-curl.sh`
 
 ## Notes
 

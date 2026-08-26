@@ -1,6 +1,6 @@
 package com.shad.basic_security.application;
 
-import com.shad.basic_security.domain.service.AdminAuthenticationService;
+import com.shad.basic_security.domain.AdminAuthenticationService;
 import org.springframework.stereotype.Service;
 
 @Service

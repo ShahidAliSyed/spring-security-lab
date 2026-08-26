@@ -1,4 +1,4 @@
-package com.shad.basic_security.domain.service;
+package com.shad.basic_security.domain;
 
 import org.springframework.stereotype.Service;
 

@@ -1,4 +1,4 @@
-package com.shad.basic_security.infrastructure.config;
+package com.shad.basic_security.infrastructure;
 
 import com.shad.basic_security.infrastructure.dto.Users;
 import com.shad.basic_security.infrastructure.persistence.UsersRepository;

@@ -1,11 +1,27 @@
 spring:
   application:
-    name: basic-security
+    name: jwt-security
   datasource:
-    url: jdbc:h2:mem:basicsecurity;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
-    driver-class-name: org.h2.Driver
-    username: sa
-    password:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:postgres}
+    driver-class-name: org.postgresql.Driver
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:Postgres1234}
   jpa:
     hibernate:
-      ddl-auto: none
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    open-in-view: false
+
+server:
+  servlet:
+    context-path: /api
+
+logging:
+  level:
+    root: INFO
+    org.springframework.security: INFO
+
+app:
+  jwt:
+    secret: "dev-only-jwt-secret-change-this-123456789"
+    expiration-seconds: 180
