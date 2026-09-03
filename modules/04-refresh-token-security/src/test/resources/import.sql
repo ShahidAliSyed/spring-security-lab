@@ -1,0 +1,3 @@
+INSERT INTO users (id, created_at, email, enabled, name, password_hash, role) VALUES (1, CURRENT_TIMESTAMP, 'admin@retailbank.local', TRUE, 'Aisha Admin', '$2a$10$/hjgv5n9fFEWXVCPNouy1.00T0rmIQAJT1APUeeI6R3cpM1g9/l4e', 'ADMIN');
+INSERT INTO users (id, created_at, email, enabled, name, password_hash, role) VALUES (2, CURRENT_TIMESTAMP, 'access.analyst@retailbank.local', TRUE, 'Access Analyst', '$2a$10$/hjgv5n9fFEWXVCPNouy1.00T0rmIQAJT1APUeeI6R3cpM1g9/l4e', 'ADMIN');
+INSERT INTO users (id, created_at, email, enabled, name, password_hash, role) VALUES (3, CURRENT_TIMESTAMP, 'disabled.user@example.com', FALSE, 'Disabled User', '$2b$10$x0kSNGSEx6kzE6ngmT1Wg.ICLHuqqAwkuMiRzT7AxSYKcIdzXnipS', 'USER');

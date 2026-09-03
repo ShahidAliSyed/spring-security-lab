@@ -19,6 +19,8 @@
     <modules>
         <module>modules/01-basic-security</module>
         <module>modules/02-jwt-security</module>
+        <module>modules/03-keystore-security</module>
+        <module>modules/04-refresh-token-security</module>
     </modules>
 
     <properties>
